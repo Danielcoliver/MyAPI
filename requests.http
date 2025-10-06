@@ -1,0 +1,27 @@
+### Listar produtos
+GET https://localhost:7169/api/products
+Accept: application/json
+
+
+### Criar produto
+POST https://localhost:7169/api/products
+Content-Type: application/json
+
+
+{
+"name": "Lápis",
+"price": 1.20
+}
+
+
+### Buscar por id (substitua o id)
+GET https://localhost:7169/api/products/{{PRODUCT_ID}}
+Accept: application/json
+
+
+### Deletar por id
+DELETE https://localhost:7169/api/products/{{PRODUCT_ID}}
+
+
+### Curl equivalente (exemplo create)
+# curl -k -X POST https://localhost:7169/api/products -H "Content-Type: application/json" -d '{"name":"Borracha","price":0.75}'
